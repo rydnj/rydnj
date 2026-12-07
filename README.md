@@ -9,6 +9,12 @@ I'm an ML engineer with an MS in AI from Northeastern. The part I care about com
 
 [Portfolio](https://rydnj.github.io/) · [LinkedIn](https://linkedin.com/in/ryan-denny-02) · [Springer paper](https://doi.org/10.1007/978-981-99-8324-7_16)
 
+## Stack
+
+- **ML and AI:** PyTorch · TensorFlow · scikit-learn · LightGBM · XGBoost · Hugging Face · LangChain · LangGraph · OpenAI API
+- **Data and backend:** Python · SQL · PostgreSQL and pgvector · SQL Server · FastAPI · Pandas · NumPy
+- **Web and infrastructure:** TypeScript · React · Next.js · SvelteKit · Docker · Terraform · AWS · GitHub Actions
+
 ## Featured: ClaimLens
 
 [![ClaimLens's overview: claims answered within policy, its headline figures, and the same question asked as three roles](assets/claimlens-overview.png)](https://github.com/rydnj/claimlens)
@@ -37,9 +43,3 @@ I'm an ML engineer with an MS in AI from Northeastern. The part I care about com
 ## Research
 
 **[Deep Spatiotemporal Network-Based Indian Sign Language Recognition from Videos](https://doi.org/10.1007/978-981-99-8324-7_16)**, Springer LNNS 839 (ICITA 2023). It fuses Inception-ResNet-v2 and VLDN features with an LSTM encoder-decoder, reaching 97.9% accuracy on INCLUDE-50 and beating ResNet-BiLSTM baselines by 3.4–23.7%.
-
-## Stack
-
-- **ML and AI:** PyTorch · TensorFlow · scikit-learn · LightGBM · XGBoost · Hugging Face · LangChain · LangGraph · OpenAI API
-- **Data and backend:** Python · SQL · PostgreSQL and pgvector · SQL Server · FastAPI · Pandas · NumPy
-- **Web and infrastructure:** TypeScript · React · Next.js · SvelteKit · Docker · Terraform · AWS · GitHub Actions
